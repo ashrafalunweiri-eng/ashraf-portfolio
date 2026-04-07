@@ -1,0 +1,488 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Open+Sans:wght@400;500&display=swap');
+html{
+scroll-behavior: smooth;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1E293B;
+    color: #374151;
+    font-family: 'Open Sans', sans-serif;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #0F172A;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-radius: 20px;
+    width: 90%;
+    max-width: 1500px;
+    margin: 2px auto;
+    position: sticky;
+    top: 20px;
+    z-index: 1000;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.5);
+}
+
+nav img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+nav h3 {
+    font-family: "Kaisei Decol", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.2rem;
+    color: #ffffff;
+    flex-grow: 1;
+    margin-left: 15px;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    
+}
+
+nav ul li {
+    padding-right:40px ;
+  font-family: "Kaisei Decol", serif;
+  font-weight: 400;
+  font-style: normal;
+    font-size: 1.2rem;
+    color: #FFFFFF;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease;
+    
+}
+
+nav ul li:hover {
+    color: #F9F044;
+    transform: translateY(-2px);
+}
+
+#home,
+#about,
+#project,
+#contact{
+scroll-margin-top:120px;
+}
+
+.Home {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+    padding: 40px 5%;
+    margin-top: 60px;
+    margin-bottom: 200px;
+
+    gap: 80px;}
+
+.Home img {
+    width: 250px;
+    height: 500px;
+    object-fit: cover;
+    box-shadow: 0 20px 40px rgba(244, 63, 94, 0.2);
+
+    border-radius: 60% 40% 70% 70% / 60% 30% 70% 40%;
+    animation: blob-bounce 8s infinite alternate ease-in-out;
+}
+
+@keyframes blob-bounce {
+    0% { border-radius: 60% 40% 70% 70% / 60% 30% 70% 40%; }
+    50% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
+    100% { border-radius: 60% 40% 70% 70% / 60% 30% 70% 40%; }
+}
+
+.Home p {
+    font-size: 2.6rem;
+    max-width: 500px;
+    color: #ffffff;
+    font-weight: 600;
+    font-family: "Krona One", sans-serif;
+    font-style: normal;
+    text-shadow: 0px 4px 17px rgb(255, 255, 255,0.4);
+
+}
+
+
+
+
+
+.About ul, .project ul, .Contact ul, .Contact form ul {
+    margin-bottom: 5px;
+    padding: 0;
+
+}
+
+.About ul li, .project ul li, .Contact ul li, .Contact form ul li {
+    font-family: "Kaisei HarunoUmi", serif;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 2rem;
+    color:#FFFFFF;
+    display: inline-block;
+    text-transform: capitalize;
+}
+.About ul, .project ul, .Contact ul, .Contact form ul {
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.About ul li, .project ul li, .Contact ul li, .Contact form ul li {
+    position: relative;
+    padding-left: 22px;
+    list-style: none;
+}
+
+.About ul li::before,
+.project ul li::before,
+.Contact ul li::before,
+.Contact form ul li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.2em;
+    color: currentColor;
+}
+
+.About ul li{
+    color: #000000;
+}
+
+
+.About, .project {
+    padding: 60px 5%;
+    max-width: 1350px;
+    margin: 0 auto;
+    margin-bottom: 80px;
+}
+
+.About > p {
+    font-size: 1.1rem;
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 60px;
+    max-width: 1350px;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: "Krona One", sans-serif;
+    font-style: normal;
+    text-shadow: 0px 4px 17px rgba(255, 255, 255, 0.4);
+}
+
+
+
+.Aboutcon {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+
+}
+
+.Aboutconweb , .Aboutconui {
+    background-color: #22C55E;
+    padding: 40px;
+    padding-top: 20px;
+    margin: 30px 30px;
+    border-radius: 70px;
+    margin-bottom: 40px;
+    width: 563px;
+    height: 521px;
+    box-shadow: 0 4px 80px rgba(255, 255, 255, 0.4);
+    border: 1px solid #000000;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.web-project > div, .ui-design > div {
+    display: inline-block;
+    width: 396px;
+    height: 669px;
+    background-color: #22C55E;
+    padding: 30px;
+    border-radius: 24px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.04);
+    border: 1px solid #000000;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+
+
+.About > div:hover, .web-project > div:hover, .ui-design > div:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+}
+
+
+
+.About > div p, .web-project > div p, .ui-design > div p {
+    color: #000000;
+    margin-bottom: 30px;
+    font-size: 0.9rem;
+    font-family: "Kaisei Decol", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+.Aboutcon img, .web-project > div img, .ui-design > div img {
+    display: inline-block;
+    object-fit: cover;
+    margin: 5px;
+    border-radius: 10px;
+    margin-bottom: 13px;
+    border: 1px solid #000000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.About > div img:hover, .web-project > div img:hover, .ui-design > div img:hover {
+    transform: scale(1.03) translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    z-index: 2;
+    position: relative;
+}
+
+.Aboutconweb img {
+    width: calc(51% - 18px);
+    height: 105px;
+}
+
+.Aboutconui img {
+    width: calc(26% - 18px);
+    height: 220px;
+    
+}
+
+.web-project{
+    margin-bottom: 80px;
+}
+.web-project > div img{
+    width: calc(50% - 13px);
+    height: 75px;
+
+}
+
+.ui-design > div img{
+    width: calc(34% - 18px);
+    height: 207px;
+}
+
+.ui-design .Dashboard img{
+margin-bottom: 0px;
+}
+
+.web-project .Am1 {
+    background-color: #94A3B8;
+
+}
+.web-project .Am2 {
+    background-color: #A3BDB4;
+}
+.web-project .Am3 {
+    background-color: #D3DEED;
+}
+
+.ui-design .moaqety {
+    background-color: #5BA291;
+}
+
+.ui-design .Library {
+    background-color: #FFCFAE;
+}
+.ui-design .Dashboard {
+    background-color: #CDDDF3;
+}
+
+
+.Am1 ul li, .Am2 ul li, .Am3 ul li, .moaqety ul li, .Library ul li, .Dashboard ul li{
+color: #000;
+
+}
+
+/* =========================================
+   7. قسم التواصل والنماذج (Contact & Form)
+========================================= */
+.Contact {
+    padding: 80px 5%;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.Contact form {
+    max-width: 900px;
+    margin: 0 auto 50px;
+    padding: 50px 40px;
+    border-radius: 24px;
+    text-align: left;
+
+}
+
+.Contact form ul li {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.Contact input[type="text"], 
+.Contact input[type="email"] {
+    width: 100%;
+    padding: 16px 20px;
+    margin-bottom: 30px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: #ffffff;
+    border-radius: 40px;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s ease;
+    box-shadow: inset 0 3px 8px rgba(0,0,0,0.25);
+}
+
+.Contact input[type="text"]{
+    height: 120px;
+}
+
+
+.Contact input[type="text"]:focus, 
+.Contact input[type="email"]:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.1);
+}
+
+.Contact input[type="submit"] {
+    width: 100%;
+    padding: 18px;
+    background: linear-gradient(135deg, #341717 0%, #000000 100%);
+    color: #ffffff;
+    font-size: 1.2rem;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+    box-shadow: 0 10px 20px rgba(244, 63, 94, 0.2);
+}
+
+.Contact input[type="submit"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(244, 63, 94, 0.3);
+}
+
+.Contact input[type="submit"]:active {
+    transform: translateY(0);
+}
+
+
+.Contact a {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+.Contact a img {
+    width: 50px;
+    height: 50px;
+    border-radius: 16px;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, border-radius 0.3s ease;
+}
+
+.Contact a:hover img {
+    transform: translateY(-8px) rotate(5deg);
+    border-radius: 50%;
+}
+
+
+
+@media (max-width: 1024px) {
+    .About > div img, .web-project > div img, .ui-design > div img {
+        width: calc(33.33% - 14px); 
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        border-radius: 20px;
+        padding: 20px;
+    }
+    
+    nav h3 {
+        margin: 10px 0;
+        margin-left: 0;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .Home p {
+        font-size: 1.2rem;
+    }
+
+    .About > div, .web-project > div, .ui-design > div {
+        padding: 30px 20px;
+    }
+
+    .About > div img, .web-project > div img, .ui-design > div img {
+        width: calc(50% - 14px);
+        height: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        width: 95%;
+    }
+
+    .About > div img, .web-project > div img, .ui-design > div img {
+        width: 100%;
+        margin: 10px 0;
+        height: 220px;
+    }
+    
+    .Contact form {
+        padding: 30px 20px;
+    }
+}
+nav ul li a{
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+nav ul li a:visited{
+    color: #FFFFFF;
+}
+
+nav ul li a:hover{
+    color: #F9F044;
+}
